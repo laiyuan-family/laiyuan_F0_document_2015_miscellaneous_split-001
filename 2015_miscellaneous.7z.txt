@@ -1,0 +1,35 @@
+
+7-Zip 26.00 (x64) : Copyright (c) 1999-2026 Igor Pavlov : 2026-02-12
+ 64-bit locale=C.UTF-8 Threads:4 OPEN_MAX:1024, ASM
+
+Scanning the drive for archives:
+1 file, 3448001 bytes (3368 KiB)
+
+Listing archive: /mnt/sda1/tmp/zip/2015_miscellaneous.7z.001
+
+--
+Path = /mnt/sda1/tmp/zip/2015_miscellaneous.7z.001
+Type = Split
+Physical Size = 3448001
+Volumes = 1
+Total Physical Size = 3448001
+----
+Path = 2015_miscellaneous.7z
+Size = 3448001
+--
+Path = 2015_miscellaneous.7z
+Type = 7z
+Physical Size = 3448001
+Headers Size = 287
+Method = LZMA2:22
+Solid = +
+Blocks = 1
+
+   Date      Time    Attr         Size   Compressed  Name
+------------------- ----- ------------ ------------  ------------------------
+2026-07-07 10:20:16 D....            0            0  2015_miscellaneous
+2026-07-07 09:38:08 D....            0            0  2015_miscellaneous/primary-school-graduation-photo
+2026-07-07 08:51:11 ....A      1815455      3447714  2015_miscellaneous/primary-school-graduation-photo/20260707_165110.heic
+2026-07-07 08:51:51 ....A      1700868               2015_miscellaneous/primary-school-graduation-photo/20260707_165151.heic
+------------------- ----- ------------ ------------  ------------------------
+2026-07-07 10:20:16            3516323      3447714  2 files, 2 folders
